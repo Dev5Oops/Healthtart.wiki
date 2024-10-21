@@ -1,0 +1,1 @@
+![healthtart 로고](healthtart_readmeimages/01.프로젝트개요/01_healthtart로고.jpg)
