@@ -1,1 +1,1 @@
-![healthtart 로고](healthtart_readmeimages/01.프로젝트개요/01_healthtart로고.jpg)
+![healthtart 로고](https://github.com/Dev5Oops/Healthtart/blob/98a1a9bc53115ef0aaafe988c710b987851a0f1f/healthtart_readmeimages/01.%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EA%B0%9C%EC%9A%94/01_healthtart%EB%A1%9C%EA%B3%A0.jpg)
